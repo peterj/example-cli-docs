@@ -136,6 +136,16 @@ cloudctl logs production
 
 ---
 
+## `cloudctl test`
+
+Run tests for the current project.
+
+```bash
+cloudctl test
+```
+
+---
+
 ## Global Options
 
 These options are available for all commands:
